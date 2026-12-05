@@ -1,13 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this protocol, please cite it as below."
 title: "Experiment Protocol: Validating TACS and IPR (Multimodal Entity Indexing)"
-version: "0.3"
-doi: 10.5281/zenodo.24356442
-date-released: "2026-11-19"
+type: software
+version: "0.4"
+date-released: 2026-12-05
+doi: 10.5281/zenodo.24851443
 license: CC-BY-4.0
-url: "https://multimodalentity.org/protocol.html"
-repository: "https://github.com/multimodalentity/protocol"
+url: "https://multimodalentity.org"
+repository-code: "https://github.com/multimodalentity/protocol"
+abstract: "Draft v0.4 of the experiment protocol. Ordinal rank outcome as the primary confirmatory test (threshold odds ratio 2.4); not peer reviewed; not yet pre-registered; no data collected."
 authors:
-  - family-names: "Tumengkol"
+  - family-names: Tumengkol
     given-names: "S. S."
     orcid: "https://orcid.org/0009-0004-9426-7060"
